@@ -16,3 +16,16 @@ set viminfofile=~/.vim/viminfo
 
 set termguicolors
 colorscheme teal
+
+let v:clipproviders['wl-copy'] = {
+			\ 'available' : { -> executable('wl-copy') && executable('wl-paste') },
+			\ 'copy' : {
+			\	'+': { reg, type, lines -> system('wl-copy', lines) },
+			\	'*': { reg, type, lines -> system('wl-copy --primary', lines) },
+			\},
+			\ 'paste': {
+			\	'+': { reg -> ['', systemlist('wl-paste --no-newline')] },
+			\	'*': { reg -> ['', systemlist('wl-paste --primary --no-newline')] },
+			\},
+			\}
+set clipmethod=wl-copy
