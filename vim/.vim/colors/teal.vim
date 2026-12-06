@@ -24,7 +24,7 @@ function! s:paint(group, fg, bg, attr)
 	execute l:cmd
 endfunction
 
-" Core UI
+" vim ui
 call s:paint('Normal',       s:main,   s:bg,     'NONE')
 call s:paint('NonText',      s:accent, s:bg,     'NONE')
 call s:paint('EndOfBuffer',  s:main_mute, s:bg,     'NONE')
@@ -36,13 +36,13 @@ call s:paint('CursorLine',   s:main,       s:bg, 'NONE')
 call s:paint('CursorColumn', '',       s:accent, 'NONE')
 call s:paint('ColorColumn',  '',       s:accent, 'NONE')
 
-" Selection, Search & Matching
+" selection/search/matching
 call s:paint('Visual',       s:bg,     s:main,   'NONE')
 call s:paint('Search',       s:bg,     s:accent,   'NONE')
 call s:paint('IncSearch',    s:bg,     s:accent,   'NONE')
 call s:paint('MatchParen',   s:bg,     s:main,   'NONE')
 
-" Statusline, Tabline & Messages
+" status-line/tab-line/messages
 call s:paint('StatusLine',   s:bg,     s:main,   'NONE')
 call s:paint('StatusLineNC', s:bg,   s:main_mute, 'NONE')
 call s:paint('TabLine',      s:main_mute,   s:bg, 'NONE')
@@ -53,16 +53,19 @@ call s:paint('MoreMsg',      s:bg,   s:main,     'NONE')
 call s:paint('WarningMsg',   s:bg,   s:main, 'NONE')
 call s:paint('ErrorMsg',     s:bg,     s:main,   'NONE')
 
-" Popup Menu (Autocomplete)
+" popup-menu
 call s:paint('Pmenu',        s:bg,   s:main, 'NONE')
 call s:paint('PmenuSel',     s:main,     s:bg,   'NONE')
 call s:paint('PmenuSbar',    s:main,       s:accent, 'NONE')
 call s:paint('PmenuThumb',   s:bg,       s:main,   'NONE')
 
-" Wild Menu (Tab Autocomplete)
+" wild-menu
 call s:paint('WildMenu',	s:bg,	s:main,	'NONE')
 
-" C Syntax (Main = Code, Accent = Comments & Preprocessor)
+" toml-headers
+call s:paint('Title',	s:accent,	'',	'NONE')
+
+" syntax
 call s:paint('Identifier',   s:main,   '',       'NONE')
 call s:paint('Statement',    s:accent,   '',       'NONE')
 call s:paint('Type',         s:accent,   '',       'NONE')

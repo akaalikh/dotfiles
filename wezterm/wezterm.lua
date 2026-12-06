@@ -1,11 +1,9 @@
 local wezterm = require("wezterm")
 local config = wezterm.config_builder()
 
--- Window decorations & tab bar (Alacritty has no tab bar by default)
 config.window_decorations = "NONE"
 config.enable_tab_bar = false
 
--- Window padding (x = 20, y = 20)
 config.window_padding = {
 	left = 20,
 	right = 20,
@@ -13,12 +11,9 @@ config.window_padding = {
 	bottom = 20,
 }
 
--- Colors (Alacritty default palette + your custom primary & cursor colors)
 config.colors = {
 	background = "#001216",
 	foreground = "#1295a1",
-
-	-- Match Alacritty's cursor (foreground color background, background color text)
 	cursor_bg = "#1295a1",
 	cursor_fg = "#001216",
 	cursor_border = "#1295a1",
@@ -45,7 +40,6 @@ config.colors = {
 	},
 }
 
--- Font (WezTerm automatically picks up Bold, Italic, and Bold Italic styles)
 config.font = wezterm.font("Hack Nerd Font Mono", {weight = 'Bold'})
 config.font_size = 10.0
 config.font = wezterm.font_with_fallback({

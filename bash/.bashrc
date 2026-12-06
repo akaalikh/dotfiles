@@ -16,9 +16,6 @@ alias ls='ls --color=auto'
 alias ll='ls -la'
 alias grep='grep --color=auto'
 alias ff='fastfetch'
+alias lll='ls -la | less'
 PS1='[\u@\h \W]\$ '
 
-
-# Added by Antigravity CLI installer
-export PATH="/home/ali/.local/bin:$PATH"
-export PATH="/home/ali/.local/bin:$PATH"
