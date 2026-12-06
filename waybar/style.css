@@ -1,0 +1,50 @@
+* {
+	font-family: "Hack Nerd Font Propo";
+	font-size: 12px;
+	font-weight: bold;
+}
+
+window#waybar {
+	background-color: #001216;
+	color: #1295a1;
+	padding: 10px 40px;
+}
+
+.modules-right {
+	padding-right: 10px;
+}
+
+.modules-left {
+	padding-left: 0px;
+}
+
+#workspaces button {
+	padding: 0 10px;
+	border: none;
+	border-radius: 0;
+}
+
+#workspaces button:hover {
+	background: #00121a;
+	transition-duration: 0;
+	border: 0;
+	background: transparent;
+	box-shadow: none;
+	text-shadow: none;
+}
+
+#workspaces button.focus, #workspaces button.active {
+	color: #1295a1;
+}
+
+tooltip {
+	background: #001216;
+	border: 1px solid #1295a1;
+	border-radius: 0;
+}
+
+tooltip label {
+	color: #1295a1;
+	font-size:11px;
+	padding: 0px;
+}

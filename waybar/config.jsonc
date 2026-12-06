@@ -1,0 +1,115 @@
+{
+	"height": 24,
+	"spacing": 14,
+	"modules-left": [
+		"niri/workspaces",
+		"mpris"
+	],
+	"modules-center": [
+		"clock"
+	],
+	"modules-right": [
+		"network",
+		"custom/vpn",
+		"cpu",
+		"memory",
+		"battery",
+		"pulseaudio",
+		"backlight",
+		"niri/language"
+	],
+	"clock": {
+		"interval": 1,
+		"format": "{:%H:%M:%S}",
+		"tooltip-format":
+		"<tt>{calendar}</tt>",
+		"calendar": {
+			"format": {
+				"today":
+				"<span color='#001214' background='#087683'><b>{}</b></span>"
+			}
+		}
+	},
+	"network": {
+		"interval": 5,
+		"format-disabled": "󰤭",
+		"format-wifi": "{icon}",
+		"format-ethernet": "󰈀",
+		"format-disconnected": "󰤭",
+		"tooltip-format-wifi": "Network: {essid}\nSignal: {signalStrength}%\nIP:{ipaddr}/{cidr}\nGateway: {gwaddr}",
+		"tooltip-format-ethernet": "IP:{ipaddr}/{cidr}\nGateway: {gwaddr}",
+		"tooltip-format-disconnected": "No network connection",
+		"tooltip-format-disabled": "wifi disabled",
+		"format-icons": ["󰤯", "󰤟", "󰤢", "󰤥", "󰤨"],
+		"on-click": "networkmanager_dmenu",
+		"on-click-right": "rfkill toggle wifi"
+	},
+	"custom/vpn": {
+   		"format": "{}",
+    		"exec": "/home/ali/.config/waybar/scripts/vpn.sh",
+    		"return-type": "json",
+    		"interval": 3,
+    		"tooltip": true
+	},
+	"cpu": {
+		"interval": 2,
+		"format": " {usage}%"
+	},
+	"memory": {
+		"format": " {}%"
+	},
+	"backlight": {
+		"format": "󰖨 {}%"
+	},
+	"niri/language": {
+    		"format": "<span text_transform=\"uppercase\">{shortDescription}</span>"
+	},
+	"battery": {
+    		"interval": 10,
+    		"format": "{icon} {capacity}%",
+    		"format-charging": "󱐋 {capacity}%",
+    		"format-alt": "{icon} {time}",
+    		"format-icons": [
+        		"󰁺", 
+        		"󰁻",
+        		"󰁼",
+        		"󰁽",
+        		"󰁾",
+        		"󰁿",
+        		"󰂀",
+        		"󰂁",
+        		"󰂂",
+        		"󰁹"
+    		]
+	},
+	"pulseaudio": {
+		"scroll-step": 5,
+    		"format": "{icon} {volume}%",
+    		"format-muted": "󰝟",
+    		"format-icons": {
+        		"headphone": "󰋋",
+        		"default": ["󰕿", "󰖀", "󰕾"]
+    		},
+		"tooltip": true,
+		"tooltip-format": "Device: {desc}\nSink Volume: {volume}%\nSource Volume: {format_source}",
+		"format-source": "{volume}%",
+    		"format-source-muted": "󰍭",
+    		"on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+    		"on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"
+	},
+	"mpris": {
+		"format": "{player_icon} {dynamic}",
+        	"format-paused": "{status_icon} <i>{dynamic}</i>",
+		"max-length": 40,
+        	"player-icons": {
+            		"default": "▶",
+            		"firefox": "󰈹",
+            		"mpv": "󰝚"
+        	},
+        	"status-icons": {
+            		"paused": "⏸"
+        	},
+        	"dynamic-order": ["title", "artist"],
+        	"ignored-players": ["vlc"] 
+    	}
+}
