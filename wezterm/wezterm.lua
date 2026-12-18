@@ -14,7 +14,7 @@ config.adjust_window_size_when_changing_font_size = false
 
 config.colors = require("colors") 
 
-config.font_size = 11.0
+config.font_size = 12.0
 
 config.font = wezterm.font_with_fallback({
 	{ family = "Iosevka", stretch = "Expanded", weight = "Regular" },
