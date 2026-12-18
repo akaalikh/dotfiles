@@ -12,11 +12,11 @@
 ~h
 # Command Line History (newest to oldest):
 :wq
-|2,0,1797630303,,"wq"
+|2,0,1797630508,,"wq"
+:w
+|2,0,1797630506,,"w"
 :q
 |2,0,1797630269,,"q"
-:w
-|2,0,1797628715,,"w"
 
 # Search String History (newest to oldest):
 
@@ -27,43 +27,96 @@
 # Debug Line History (newest to oldest):
 
 # Registers:
-""1	LINE	0
+"1	LINE	0
 	
-|3,1,1,1,1,0,1797630029,""
+|3,0,1,1,1,0,1797630029,""
 "2	LINE	0
 	
 |3,0,2,1,1,0,1797628741,""
 "3	LINE	0
 	# edit??
 |3,0,3,1,1,0,1797628736,"# edit??"
+""-	CHAR	0
+	/
+|3,1,36,0,1,0,1797630505,"/"
 
 # File marks:
-'0  1  16  ~/library/dotfiles/.gitignore
-|4,48,1,16,1797630303,"~/library/dotfiles/.gitignore"
-'1  1  0  ~/library/dotfiles/.git/.gitignore
-|4,49,1,0,1797630269,"~/library/dotfiles/.git/.gitignore"
-'2  8  0  ~/workbench/cprogs/main.c
-|4,50,8,0,1797630232,"~/workbench/cprogs/main.c"
-'3  1  0  ~/library/dotfiles/bash/.bashrc
-|4,51,1,0,1797628747,"~/library/dotfiles/bash/.bashrc"
-'4  7  0  ~/.bashrc
-|4,52,7,0,1797628743,"~/.bashrc"
-'5  7  7  ~/library/dotfiles/bash/.bashrc
-|4,53,7,7,1797628731,"~/library/dotfiles/bash/.bashrc"
-'6  7  7  ~/library/dotfiles/bash/.bashrc
-|4,54,7,7,1797628731,"~/library/dotfiles/bash/.bashrc"
-'7  1  0  ~/.bashrc
-|4,55,1,0,1797628727,"~/.bashrc"
-'8  1  0  ~/.bashrc
-|4,56,1,0,1797628727,"~/.bashrc"
+'0  1  0  ~/library/dotfiles/.gitignore
+|4,48,1,0,1797630508,"~/library/dotfiles/.gitignore"
+'1  6  3  ~/library/dotfiles/vim/.vim/viminfo
+|4,49,6,3,1797630487,"~/library/dotfiles/vim/.vim/viminfo"
+'2  1  16  ~/library/dotfiles/.gitignore
+|4,50,1,16,1797630303,"~/library/dotfiles/.gitignore"
+'3  1  0  ~/library/dotfiles/.git/.gitignore
+|4,51,1,0,1797630269,"~/library/dotfiles/.git/.gitignore"
+'4  8  0  ~/workbench/cprogs/main.c
+|4,52,8,0,1797630232,"~/workbench/cprogs/main.c"
+'5  1  0  ~/library/dotfiles/bash/.bashrc
+|4,53,1,0,1797628747,"~/library/dotfiles/bash/.bashrc"
+'6  7  0  ~/.bashrc
+|4,54,7,0,1797628743,"~/.bashrc"
+'7  7  7  ~/library/dotfiles/bash/.bashrc
+|4,55,7,7,1797628731,"~/library/dotfiles/bash/.bashrc"
+'8  7  7  ~/library/dotfiles/bash/.bashrc
+|4,56,7,7,1797628731,"~/library/dotfiles/bash/.bashrc"
+'9  1  0  ~/.bashrc
+|4,57,1,0,1797628727,"~/.bashrc"
 
 # Jumplist (newest first):
+-'  1  0  ~/library/dotfiles/.gitignore
+|4,39,1,0,1797630508,"~/library/dotfiles/.gitignore"
+-'  6  3  ~/library/dotfiles/vim/.vim/viminfo
+|4,39,6,3,1797630487,"~/library/dotfiles/vim/.vim/viminfo"
+-'  6  3  ~/library/dotfiles/vim/.vim/viminfo
+|4,39,6,3,1797630487,"~/library/dotfiles/vim/.vim/viminfo"
+-'  1  0  ~/library/dotfiles/vim/.vim/viminfo
+|4,39,1,0,1797630477,"~/library/dotfiles/vim/.vim/viminfo"
+-'  1  0  ~/library/dotfiles/vim/.vim/viminfo
+|4,39,1,0,1797630477,"~/library/dotfiles/vim/.vim/viminfo"
+-'  1  16  ~/library/dotfiles/.gitignore
+|4,39,1,16,1797630303,"~/library/dotfiles/.gitignore"
 -'  1  16  ~/library/dotfiles/.gitignore
 |4,39,1,16,1797630303,"~/library/dotfiles/.gitignore"
 -'  1  0  ~/library/dotfiles/.git/.gitignore
 |4,39,1,0,1797630269,"~/library/dotfiles/.git/.gitignore"
 -'  1  0  ~/library/dotfiles/.git/.gitignore
 |4,39,1,0,1797630269,"~/library/dotfiles/.git/.gitignore"
+-'  1  0  ~/library/dotfiles/.git/.gitignore
+|4,39,1,0,1797630269,"~/library/dotfiles/.git/.gitignore"
+-'  1  0  ~/library/dotfiles/.git/.gitignore
+|4,39,1,0,1797630269,"~/library/dotfiles/.git/.gitignore"
+-'  1  0  ~/library/dotfiles/.git/.gitignore
+|4,39,1,0,1797630269,"~/library/dotfiles/.git/.gitignore"
+-'  1  0  ~/library/dotfiles/.git/.gitignore
+|4,39,1,0,1797630269,"~/library/dotfiles/.git/.gitignore"
+-'  1  0  ~/library/dotfiles/.git/.gitignore
+|4,39,1,0,1797630269,"~/library/dotfiles/.git/.gitignore"
+-'  1  0  ~/library/dotfiles/.git/.gitignore
+|4,39,1,0,1797630269,"~/library/dotfiles/.git/.gitignore"
+-'  8  0  ~/workbench/cprogs/main.c
+|4,39,8,0,1797630232,"~/workbench/cprogs/main.c"
+-'  8  0  ~/workbench/cprogs/main.c
+|4,39,8,0,1797630232,"~/workbench/cprogs/main.c"
+-'  8  0  ~/workbench/cprogs/main.c
+|4,39,8,0,1797630232,"~/workbench/cprogs/main.c"
+-'  8  0  ~/workbench/cprogs/main.c
+|4,39,8,0,1797630232,"~/workbench/cprogs/main.c"
+-'  8  0  ~/workbench/cprogs/main.c
+|4,39,8,0,1797630232,"~/workbench/cprogs/main.c"
+-'  8  0  ~/workbench/cprogs/main.c
+|4,39,8,0,1797630232,"~/workbench/cprogs/main.c"
+-'  8  0  ~/workbench/cprogs/main.c
+|4,39,8,0,1797630232,"~/workbench/cprogs/main.c"
+-'  8  0  ~/workbench/cprogs/main.c
+|4,39,8,0,1797630232,"~/workbench/cprogs/main.c"
+-'  8  0  ~/workbench/cprogs/main.c
+|4,39,8,0,1797630232,"~/workbench/cprogs/main.c"
+-'  8  0  ~/workbench/cprogs/main.c
+|4,39,8,0,1797630232,"~/workbench/cprogs/main.c"
+-'  8  0  ~/workbench/cprogs/main.c
+|4,39,8,0,1797630232,"~/workbench/cprogs/main.c"
+-'  8  0  ~/workbench/cprogs/main.c
+|4,39,8,0,1797630232,"~/workbench/cprogs/main.c"
 -'  8  0  ~/workbench/cprogs/main.c
 |4,39,8,0,1797630232,"~/workbench/cprogs/main.c"
 -'  8  0  ~/workbench/cprogs/main.c
@@ -80,6 +133,54 @@
 |4,39,1,0,1797630026,"~/workbench/cprogs/main.c"
 -'  1  0  ~/workbench/cprogs/main.c
 |4,39,1,0,1797630026,"~/workbench/cprogs/main.c"
+-'  1  0  ~/workbench/cprogs/main.c
+|4,39,1,0,1797630026,"~/workbench/cprogs/main.c"
+-'  1  0  ~/workbench/cprogs/main.c
+|4,39,1,0,1797630026,"~/workbench/cprogs/main.c"
+-'  1  0  ~/workbench/cprogs/main.c
+|4,39,1,0,1797630026,"~/workbench/cprogs/main.c"
+-'  1  0  ~/workbench/cprogs/main.c
+|4,39,1,0,1797630026,"~/workbench/cprogs/main.c"
+-'  1  0  ~/workbench/cprogs/main.c
+|4,39,1,0,1797630026,"~/workbench/cprogs/main.c"
+-'  1  0  ~/workbench/cprogs/main.c
+|4,39,1,0,1797630026,"~/workbench/cprogs/main.c"
+-'  1  0  ~/workbench/cprogs/main.c
+|4,39,1,0,1797630026,"~/workbench/cprogs/main.c"
+-'  1  0  ~/workbench/cprogs/main.c
+|4,39,1,0,1797630026,"~/workbench/cprogs/main.c"
+-'  1  0  ~/workbench/cprogs/main.c
+|4,39,1,0,1797630026,"~/workbench/cprogs/main.c"
+-'  1  0  ~/workbench/cprogs/main.c
+|4,39,1,0,1797630026,"~/workbench/cprogs/main.c"
+-'  1  0  ~/workbench/cprogs/main.c
+|4,39,1,0,1797630026,"~/workbench/cprogs/main.c"
+-'  1  0  ~/workbench/cprogs/main.c
+|4,39,1,0,1797630026,"~/workbench/cprogs/main.c"
+-'  5  2  ~/workbench/cprogs/main.c
+|4,39,5,2,1797630025,"~/workbench/cprogs/main.c"
+-'  5  2  ~/workbench/cprogs/main.c
+|4,39,5,2,1797630025,"~/workbench/cprogs/main.c"
+-'  5  2  ~/workbench/cprogs/main.c
+|4,39,5,2,1797630025,"~/workbench/cprogs/main.c"
+-'  5  2  ~/workbench/cprogs/main.c
+|4,39,5,2,1797630025,"~/workbench/cprogs/main.c"
+-'  5  2  ~/workbench/cprogs/main.c
+|4,39,5,2,1797630025,"~/workbench/cprogs/main.c"
+-'  5  2  ~/workbench/cprogs/main.c
+|4,39,5,2,1797630025,"~/workbench/cprogs/main.c"
+-'  5  2  ~/workbench/cprogs/main.c
+|4,39,5,2,1797630025,"~/workbench/cprogs/main.c"
+-'  5  2  ~/workbench/cprogs/main.c
+|4,39,5,2,1797630025,"~/workbench/cprogs/main.c"
+-'  5  2  ~/workbench/cprogs/main.c
+|4,39,5,2,1797630025,"~/workbench/cprogs/main.c"
+-'  5  2  ~/workbench/cprogs/main.c
+|4,39,5,2,1797630025,"~/workbench/cprogs/main.c"
+-'  5  2  ~/workbench/cprogs/main.c
+|4,39,5,2,1797630025,"~/workbench/cprogs/main.c"
+-'  5  2  ~/workbench/cprogs/main.c
+|4,39,5,2,1797630025,"~/workbench/cprogs/main.c"
 -'  5  2  ~/workbench/cprogs/main.c
 |4,39,5,2,1797630025,"~/workbench/cprogs/main.c"
 -'  5  2  ~/workbench/cprogs/main.c
@@ -96,6 +197,54 @@
 |4,39,7,1,1797629995,"~/workbench/cprogs/main.c"
 -'  7  1  ~/workbench/cprogs/main.c
 |4,39,7,1,1797629995,"~/workbench/cprogs/main.c"
+-'  7  1  ~/workbench/cprogs/main.c
+|4,39,7,1,1797629995,"~/workbench/cprogs/main.c"
+-'  7  1  ~/workbench/cprogs/main.c
+|4,39,7,1,1797629995,"~/workbench/cprogs/main.c"
+-'  7  1  ~/workbench/cprogs/main.c
+|4,39,7,1,1797629995,"~/workbench/cprogs/main.c"
+-'  7  1  ~/workbench/cprogs/main.c
+|4,39,7,1,1797629995,"~/workbench/cprogs/main.c"
+-'  7  1  ~/workbench/cprogs/main.c
+|4,39,7,1,1797629995,"~/workbench/cprogs/main.c"
+-'  7  1  ~/workbench/cprogs/main.c
+|4,39,7,1,1797629995,"~/workbench/cprogs/main.c"
+-'  7  1  ~/workbench/cprogs/main.c
+|4,39,7,1,1797629995,"~/workbench/cprogs/main.c"
+-'  7  1  ~/workbench/cprogs/main.c
+|4,39,7,1,1797629995,"~/workbench/cprogs/main.c"
+-'  7  1  ~/workbench/cprogs/main.c
+|4,39,7,1,1797629995,"~/workbench/cprogs/main.c"
+-'  7  1  ~/workbench/cprogs/main.c
+|4,39,7,1,1797629995,"~/workbench/cprogs/main.c"
+-'  7  1  ~/workbench/cprogs/main.c
+|4,39,7,1,1797629995,"~/workbench/cprogs/main.c"
+-'  7  1  ~/workbench/cprogs/main.c
+|4,39,7,1,1797629995,"~/workbench/cprogs/main.c"
+-'  1  0  ~/library/dotfiles/bash/.bashrc
+|4,39,1,0,1797628747,"~/library/dotfiles/bash/.bashrc"
+-'  1  0  ~/library/dotfiles/bash/.bashrc
+|4,39,1,0,1797628747,"~/library/dotfiles/bash/.bashrc"
+-'  1  0  ~/library/dotfiles/bash/.bashrc
+|4,39,1,0,1797628747,"~/library/dotfiles/bash/.bashrc"
+-'  1  0  ~/library/dotfiles/bash/.bashrc
+|4,39,1,0,1797628747,"~/library/dotfiles/bash/.bashrc"
+-'  1  0  ~/library/dotfiles/bash/.bashrc
+|4,39,1,0,1797628747,"~/library/dotfiles/bash/.bashrc"
+-'  1  0  ~/library/dotfiles/bash/.bashrc
+|4,39,1,0,1797628747,"~/library/dotfiles/bash/.bashrc"
+-'  1  0  ~/library/dotfiles/bash/.bashrc
+|4,39,1,0,1797628747,"~/library/dotfiles/bash/.bashrc"
+-'  1  0  ~/library/dotfiles/bash/.bashrc
+|4,39,1,0,1797628747,"~/library/dotfiles/bash/.bashrc"
+-'  1  0  ~/library/dotfiles/bash/.bashrc
+|4,39,1,0,1797628747,"~/library/dotfiles/bash/.bashrc"
+-'  1  0  ~/library/dotfiles/bash/.bashrc
+|4,39,1,0,1797628747,"~/library/dotfiles/bash/.bashrc"
+-'  1  0  ~/library/dotfiles/bash/.bashrc
+|4,39,1,0,1797628747,"~/library/dotfiles/bash/.bashrc"
+-'  1  0  ~/library/dotfiles/bash/.bashrc
+|4,39,1,0,1797628747,"~/library/dotfiles/bash/.bashrc"
 -'  1  0  ~/library/dotfiles/bash/.bashrc
 |4,39,1,0,1797628747,"~/library/dotfiles/bash/.bashrc"
 -'  1  0  ~/library/dotfiles/bash/.bashrc
@@ -114,93 +263,22 @@
 |4,39,7,0,1797628743,"~/.bashrc"
 -'  7  0  ~/.bashrc
 |4,39,7,0,1797628743,"~/.bashrc"
--'  7  0  ~/.bashrc
-|4,39,7,0,1797628743,"~/.bashrc"
--'  7  0  ~/.bashrc
-|4,39,7,0,1797628743,"~/.bashrc"
--'  7  0  ~/.bashrc
-|4,39,7,0,1797628743,"~/.bashrc"
--'  1  0  ~/.bashrc
-|4,39,1,0,1797628733,"~/.bashrc"
--'  1  0  ~/.bashrc
-|4,39,1,0,1797628733,"~/.bashrc"
--'  1  0  ~/.bashrc
-|4,39,1,0,1797628733,"~/.bashrc"
--'  1  0  ~/.bashrc
-|4,39,1,0,1797628733,"~/.bashrc"
--'  1  0  ~/.bashrc
-|4,39,1,0,1797628733,"~/.bashrc"
--'  1  0  ~/.bashrc
-|4,39,1,0,1797628733,"~/.bashrc"
--'  1  0  ~/.bashrc
-|4,39,1,0,1797628733,"~/.bashrc"
--'  1  0  ~/.bashrc
-|4,39,1,0,1797628733,"~/.bashrc"
--'  7  7  ~/library/dotfiles/bash/.bashrc
-|4,39,7,7,1797628731,"~/library/dotfiles/bash/.bashrc"
--'  7  7  ~/library/dotfiles/bash/.bashrc
-|4,39,7,7,1797628731,"~/library/dotfiles/bash/.bashrc"
--'  7  7  ~/library/dotfiles/bash/.bashrc
-|4,39,7,7,1797628731,"~/library/dotfiles/bash/.bashrc"
--'  7  7  ~/library/dotfiles/bash/.bashrc
-|4,39,7,7,1797628731,"~/library/dotfiles/bash/.bashrc"
--'  7  7  ~/library/dotfiles/bash/.bashrc
-|4,39,7,7,1797628731,"~/library/dotfiles/bash/.bashrc"
--'  7  7  ~/library/dotfiles/bash/.bashrc
-|4,39,7,7,1797628731,"~/library/dotfiles/bash/.bashrc"
--'  7  7  ~/library/dotfiles/bash/.bashrc
-|4,39,7,7,1797628731,"~/library/dotfiles/bash/.bashrc"
--'  7  7  ~/library/dotfiles/bash/.bashrc
-|4,39,7,7,1797628731,"~/library/dotfiles/bash/.bashrc"
--'  7  7  ~/library/dotfiles/bash/.bashrc
-|4,39,7,7,1797628731,"~/library/dotfiles/bash/.bashrc"
--'  7  7  ~/library/dotfiles/bash/.bashrc
-|4,39,7,7,1797628731,"~/library/dotfiles/bash/.bashrc"
--'  7  7  ~/library/dotfiles/bash/.bashrc
-|4,39,7,7,1797628731,"~/library/dotfiles/bash/.bashrc"
--'  7  7  ~/library/dotfiles/bash/.bashrc
-|4,39,7,7,1797628731,"~/library/dotfiles/bash/.bashrc"
--'  1  0  ~/.bashrc
-|4,39,1,0,1797628727,"~/.bashrc"
--'  1  0  ~/.bashrc
-|4,39,1,0,1797628727,"~/.bashrc"
--'  1  0  ~/.bashrc
-|4,39,1,0,1797628727,"~/.bashrc"
--'  1  0  ~/.bashrc
-|4,39,1,0,1797628727,"~/.bashrc"
--'  1  0  ~/.bashrc
-|4,39,1,0,1797628727,"~/.bashrc"
--'  1  0  ~/.bashrc
-|4,39,1,0,1797628727,"~/.bashrc"
--'  1  0  ~/.bashrc
-|4,39,1,0,1797628727,"~/.bashrc"
--'  1  0  ~/.bashrc
-|4,39,1,0,1797628727,"~/.bashrc"
--'  1  0  ~/library/dotfiles/bash/.bashrc
-|4,39,1,0,1797628706,"~/library/dotfiles/bash/.bashrc"
--'  1  0  ~/library/dotfiles/bash/.bashrc
-|4,39,1,0,1797628706,"~/library/dotfiles/bash/.bashrc"
--'  1  0  ~/library/dotfiles/bash/.bashrc
-|4,39,1,0,1797628706,"~/library/dotfiles/bash/.bashrc"
--'  1  0  ~/library/dotfiles/bash/.bashrc
-|4,39,1,0,1797628706,"~/library/dotfiles/bash/.bashrc"
--'  1  0  ~/library/dotfiles/bash/.bashrc
-|4,39,1,0,1797628706,"~/library/dotfiles/bash/.bashrc"
--'  1  0  ~/library/dotfiles/bash/.bashrc
-|4,39,1,0,1797628706,"~/library/dotfiles/bash/.bashrc"
--'  1  0  ~/library/dotfiles/bash/.bashrc
-|4,39,1,0,1797628706,"~/library/dotfiles/bash/.bashrc"
--'  1  0  ~/library/dotfiles/bash/.bashrc
-|4,39,1,0,1797628706,"~/library/dotfiles/bash/.bashrc"
 
 # History of marks within files (newest to oldest):
 
 > ~/library/dotfiles/.gitignore
-	*	1797630301	0
-	"	1	16
+	*	1797630506	0
+	"	1	0
 	^	1	17
-	.	1	16
-	+	1	16
+	.	1	0
+	+	1	0
+
+> ~/library/dotfiles/vim/.vim/viminfo
+	*	1797630487	0
+	"	6	3
+	^	6	4
+	.	6	3
+	+	6	3
 
 > ~/library/dotfiles/.git/.gitignore
 	*	1797630267	0
