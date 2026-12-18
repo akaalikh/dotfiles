@@ -1,0 +1,6 @@
+layout {
+	focus-ring {
+		active-color "#10b2ad"
+		inactive-color "#004f56"
+	}
+}

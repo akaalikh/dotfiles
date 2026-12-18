@@ -15,7 +15,7 @@ set incsearch
 set viminfofile=~/.vim/viminfo
 
 set termguicolors
-colorscheme teal
+colorscheme theme
 
 let v:clipproviders['wl-copy'] = {
 			\ 'available' : { -> executable('wl-copy') && executable('wl-paste') },

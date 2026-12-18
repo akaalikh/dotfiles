@@ -53,13 +53,14 @@
 	},
 	"cpu": {
 		"interval": 2,
-		"format": " {usage}%"
+		"format": "󰍛 {usage}%"
 	},
 	"memory": {
 		"format": " {}%"
 	},
 	"backlight": {
-		"format": "󰖨 {}%"
+		"format": "󰖨 {}%",
+		"scroll-step": 5
 	},
 	"niri/language": {
     		"format": "<span text_transform=\"uppercase\">{shortDescription}</span>"

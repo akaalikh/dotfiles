@@ -3,12 +3,16 @@ highlight clear
 if exists("syntax_on")
 	syntax reset
 endif
-let g:colors_name = "teal"
+let g:colors_name = "theme"
 
-let s:bg     = '#001216'
-let s:main   = '#1295a1'
-let s:accent = '#11a065' 
-let s:main_mute	= '#0f5a60'
+if filereadable(expand('~/.vim/colors/palette.vim'))
+	source ~/.vim/colors/palette.vim
+endif
+
+let s:bg	= get(g:,	'theme_bg',		'#001216')
+let s:main	= get(g:,	'theme_main',		'#1295a1')
+let s:accent	= get(g:,	'theme_accent',		'#11a065')
+let s:main_mute	= get(g:,	'theme_main_mute',	'#0f5a60')
 
 function! s:paint(group, fg, bg, attr)
 	let l:cmd = 'highlight ' . a:group
