@@ -10,6 +10,8 @@ config.window_padding = {
 	bottom = 20,
 }
 
+config.adjust_window_size_when_changing_font_size = false
+
 config.colors = require("colors") 
 
 config.font_size = 11.0
