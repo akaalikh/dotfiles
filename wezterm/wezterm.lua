@@ -43,6 +43,8 @@ config.font_rules = {
 config.bold_brightens_ansi_colors = "No"
 config.freetype_load_target = "Light"
 
+config.harfbuzz_features = { 'calt=0', 'clig=0', 'liga=0' }
+
 config.bidi_enabled = true
 config.bidi_direction = "LeftToRight"
 
