@@ -17,5 +17,6 @@ alias ll='ls -lha --color=auto --group-directories-first'
 alias grep='grep --color=auto'
 alias ff='fastfetch'
 alias lll='ls -lha --color=auto --group-directories-first | less'
+alias glow='glow -w 0 -p'
 PS1='[\u@\h \W]\$ '
 

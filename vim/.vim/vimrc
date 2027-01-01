@@ -29,3 +29,5 @@ let v:clipproviders['wl-copy'] = {
 			\},
 			\}
 set clipmethod=wl-copy
+
+set ttimeoutlen=100
